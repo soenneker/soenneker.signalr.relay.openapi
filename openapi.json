@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Cloudflare SignalR Relay Management",
+    "title": "SignalR relay Relay Management",
     "version": "1.0.0"
   },
   "paths": {

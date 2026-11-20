@@ -12,7 +12,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\src\Soenneker.Cloudflare.SignalR.OpenApi\Soenneker.Cloudflare.SignalR.OpenApi.csproj" />
+        <ProjectReference Include="..\..\src\Soenneker.SignalR.Relay.OpenApi\Soenneker.SignalR.Relay.OpenApi.csproj" />
     </ItemGroup>
 
 </Project>

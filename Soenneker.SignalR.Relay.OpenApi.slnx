@@ -7,9 +7,9 @@
     <File Path=".github/workflows/codeql.yml" />
   </Folder>
   <Folder Name="/src/">
-    <Project Path="src/Soenneker.Cloudflare.SignalR.OpenApi/Soenneker.Cloudflare.SignalR.OpenApi.csproj" />
+    <Project Path="src/Soenneker.SignalR.Relay.OpenApi/Soenneker.SignalR.Relay.OpenApi.csproj" />
   </Folder>
   <Folder Name="/test/">
-    <Project Path="test/Soenneker.Cloudflare.SignalR.OpenApi.Tests/Soenneker.Cloudflare.SignalR.OpenApi.Tests.csproj" />
+    <Project Path="test/Soenneker.SignalR.Relay.OpenApi.Tests/Soenneker.SignalR.Relay.OpenApi.Tests.csproj" />
   </Folder>
 </Solution>
